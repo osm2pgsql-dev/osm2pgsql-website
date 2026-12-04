@@ -1,0 +1,19 @@
+<svg width="700" height="200" viewBox="0 0 700 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- 2x2 Tile Grid -->
+  <rect x="20" y="50" width="45" height="45" rx="8" fill="#DDE3E8"/>
+  <rect x="75" y="50" width="45" height="45" rx="8" fill="#ADDEFF"/> <!-- Highlight -->
+  <rect x="20" y="105" width="45" height="45" rx="8" fill="#DDE3E8"/>
+  <rect x="75" y="105" width="45" height="45" rx="8" fill="#DDE3E8"/>
+
+  <!-- Wordmark -->
+  <text x="150" y="120"
+        font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"'
+        font-size="72"
+        font-weight="600"
+        letter-spacing="0.5"
+        fill="#0A1A2F">
+    Thunderforest
+  </text>
+
+</svg>

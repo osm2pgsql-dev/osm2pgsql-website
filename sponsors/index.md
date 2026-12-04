@@ -25,4 +25,5 @@ Former Sponsors:
 * 2020: <a href="https://osmfoundation.org/">OpenStreetMap Foundation</a>
 * 2022/2023: <a href="{% link generalization/index.md %}">Prototype Fund</a>
 * <a href="https://www.geofabrik.de/">Geofabrik</a>
+* <a href="https://www.sovereign.tech/programs/fellowship">Sovereign Tech Fellowship</a>
 
