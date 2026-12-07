@@ -55,6 +55,12 @@ osm2pgsql.
   steps.
 
 
+## Implementation Phase
+
+* [Status of implementation phase]({% link project-coda/implementation-phase.md %})
+* [Deciding on backend]({% link project-coda/deciding-on-backend.md %})
+* [Low-level encoding]({% link project-coda/low-level-encoding.md %})
+
 
 ## Funding
 
