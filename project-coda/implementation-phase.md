@@ -57,7 +57,7 @@ Comparing osm2pgsql runs for the planet file:
 
 * The baseline is an import with the pgsql middle backend and a flat node
   file. This takes about 18h 22mins. The middle tables including indexes
-  need about 300 GB plus another 110 GB for the flat node file.
+  need about 330 GB plus another 110 GB for the flat node file.
 * With LevelDB CODA the import takes about 16h 37mins. Most of the time
   saved is because we don't need to build the indexes for the middle tables
   in the database. The CODA database needs about 114 GByte, only about a
