@@ -625,6 +625,13 @@ div.news-date-small {
 
 // ---------------- contribute: software list ----------------
 
+@media screen and (min-width: 1000px) {
+    table.software-versions {
+        position: relative;
+        left: calc(50% - 50vw + 20px);
+    }
+}
+
 table.software-versions {
     border-top: 1px solid $osm2pgsql-color-box-border;
     border-bottom: 1px solid $osm2pgsql-color-box-border;
