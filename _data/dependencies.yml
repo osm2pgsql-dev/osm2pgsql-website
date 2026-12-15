@@ -28,6 +28,10 @@ repositories:
     - id: fedora_rawhide
       name: Fedora Rawhide
       gs: groupstart
+    - id: fedora_45
+      name: Fedora 45
+      date: 2026-11-03
+      eol: 2027-12-08
     - id: fedora_44
       name: Fedora 44
       date: 2026-04-28
@@ -36,10 +40,6 @@ repositories:
       name: Fedora 43
       date: 2025-10-28
       eol: 2026-12-09
-    - id: fedora_42
-      name: Fedora 42
-      date: 2025-04-15
-      eol: 2026-05-13
     - id: centos_8
       name: CentOS 8
       date: 2019-09-24
@@ -61,6 +61,7 @@ packages:
     - proj
     - catch
     - fmt
+    - cli11
     - libosmium
     - protozero
     - pyosmium
